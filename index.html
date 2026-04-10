@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeHaven - A comprehensive Gender-Based Violence awareness platform providing information, resources, anonymous reporting, and support services.">
+    <title>SafeHaven — End Gender-Based Violence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Emergency Hotline Banner -->
+    <div class="hotline-banner" id="hotline-banner">
+        <div class="hotline-content">
+            <span class="hotline-pulse"></span>
+            <span>🆘 If you're in danger, call the GBV Hotline now: <a href="tel:0551009000" class="hotline-number">055 100 9000</a></span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🛡️</span>
+                <span class="logo-text">Safe<span class="logo-accent">Haven</span></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#awareness" class="nav-link">Awareness</a></li>
+                <li><a href="#signs" class="nav-link">Signs of Abuse</a></li>
+                <li><a href="#safety" class="nav-link">Safety Tips</a></li>
+                <li><a href="#report" class="nav-link">Report</a></li>
+                <li><a href="#support" class="nav-link">Support</a></li>
+            </ul>
+            <a href="tel:0551009000" class="nav-cta">
+                <span class="cta-pulse"></span>
+                📞 Hotline
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <img src="images/hero.png" alt="Women standing together in solidarity" class="hero-bg">
+        <div class="hero-content">
+            <div class="hero-badge">Together We Can End GBV</div>
+            <h1 class="hero-title">Break the Silence.<br><span class="title-accent">End the Violence.</span></h1>
+            <p class="hero-subtitle">Gender-Based Violence affects millions worldwide. You are not alone. SafeHaven connects you with the resources, support, and safety information you need.</p>
+            <div class="hero-actions">
+                <a href="#report" class="btn btn-primary">Report Anonymously</a>
+                <a href="#awareness" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="736000000">0</span>
+                    <span class="stat-label">Women affected globally</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="70">0%</span>
+                    <span class="stat-label">Cases go unreported</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="100">0%</span>
+                    <span class="stat-label">Confidential support</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to learn more</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Awareness Section -->
+    <section class="section awareness" id="awareness">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Understanding GBV</span>
+                <h2 class="section-title">What is Gender-Based Violence?</h2>
+                <p class="section-desc">Gender-Based Violence (GBV) refers to harmful acts directed at an individual based on their gender. It is rooted in gender inequality, abuse of power, and harmful norms.</p>
+            </div>
+
+            <div class="awareness-grid">
+                <div class="awareness-image-wrapper">
+                    <img src="images/awareness.png" alt="Reaching out for help" class="awareness-image">
+                    <div class="image-overlay-card">
+                        <span class="overlay-icon">💡</span>
+                        <p>GBV can happen to anyone, regardless of age, ethnicity, or social status</p>
+                    </div>
+                </div>
+                <div class="awareness-content">
+                    <h3 class="awareness-subtitle">Types of Gender-Based Violence</h3>
+                    <div class="type-cards">
+                        <div class="type-card" data-aos="fade-up">
+                            <div class="type-icon">👊</div>
+                            <div class="type-info">
+                                <h4>Physical Violence</h4>
+                                <p>Hitting, slapping, kicking, burning, or any act that causes physical harm or injury to another person.</p>
+                            </div>
+                        </div>
+                        <div class="type-card" data-aos="fade-up">
+                            <div class="type-icon">💔</div>
+                            <div class="type-info">
+                                <h4>Emotional / Psychological</h4>
+                                <p>Threats, intimidation, humiliation, isolation, constant criticism, and controlling behaviour.</p>
+                            </div>
+                        </div>
+                        <div class="type-card" data-aos="fade-up">
+                            <div class="type-icon">⚠️</div>
+                            <div class="type-info">
+                                <h4>Sexual Violence</h4>
+                                <p>Any unwanted sexual act or attempt, including rape, sexual harassment, and forced marriage.</p>
+                            </div>
+                        </div>
+                        <div class="type-card" data-aos="fade-up">
+                            <div class="type-icon">💰</div>
+                            <div class="type-info">
+                                <h4>Economic Abuse</h4>
+                                <p>Controlling a partner's access to financial resources, withholding money, or preventing employment.</p>
+                            </div>
+                        </div>
+                        <div class="type-card" data-aos="fade-up">
+                            <div class="type-icon">📱</div>
+                            <div class="type-info">
+                                <h4>Digital / Online Abuse</h4>
+                                <p>Cyberstalking, revenge porn, online harassment, and using technology to monitor or control.</p>
+                            </div>
+                        </div>
+                        <div class="type-card" data-aos="fade-up">
+                            <div class="type-icon">🏛️</div>
+                            <div class="type-info">
+                                <h4>Harmful Traditional Practices</h4>
+                                <p>Female genital mutilation (FGM), honour killings, forced marriage, and dowry-related violence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signs of Abuse Section -->
+    <section class="section signs-section" id="signs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Recognize the Signs</span>
+                <h2 class="section-title">Signs of Abuse</h2>
+                <p class="section-desc">Abuse can be subtle and hard to recognize. Knowing the warning signs can help you identify a dangerous situation — for yourself or someone you know.</p>
+            </div>
+
+            <div class="signs-grid">
+                <div class="sign-card glass-card">
+                    <div class="sign-number">01</div>
+                    <div class="sign-icon">😰</div>
+                    <h4>Fear of Partner</h4>
+                    <p>Walking on eggshells around your partner, feeling anxious about what they might do or say.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">02</div>
+                    <div class="sign-icon">🔒</div>
+                    <h4>Isolation</h4>
+                    <p>Being cut off from friends and family, being monitored or controlled in social interactions.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">03</div>
+                    <div class="sign-icon">🗣️</div>
+                    <h4>Constant Criticism</h4>
+                    <p>Being belittled, humiliated, or made to feel worthless on a regular basis.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">04</div>
+                    <div class="sign-icon">🤕</div>
+                    <h4>Unexplained Injuries</h4>
+                    <p>Frequent bruises, burns, or injuries with implausible explanations or excuses.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">05</div>
+                    <div class="sign-icon">📵</div>
+                    <h4>Controlling Behaviour</h4>
+                    <p>Partner controls finances, phone, social media, or daily activities and movements.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">06</div>
+                    <div class="sign-icon">😶</div>
+                    <h4>Withdrawal</h4>
+                    <p>Sudden changes in personality, becoming withdrawn, depressed, or losing interest in activities once enjoyed.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">07</div>
+                    <div class="sign-icon">🎭</div>
+                    <h4>Excusing Behaviour</h4>
+                    <p>Making excuses or covering up for the abuser's behaviour, blaming themselves for the abuse.</p>
+                </div>
+                <div class="sign-card glass-card">
+                    <div class="sign-number">08</div>
+                    <div class="sign-icon">⚡</div>
+                    <h4>Explosive Anger</h4>
+                    <p>Partner has unpredictable mood swings, explosive anger, or threatens to harm you or others.</p>
+                </div>
+            </div>
+
+            <div class="signs-cta">
+                <p>If you recognize these signs in yourself or someone close to you, <strong>help is available</strong>.</p>
+                <a href="tel:0551009000" class="btn btn-primary">
+                    📞 Call Hotline: 055 100 9000
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Tips Section -->
+    <section class="section safety-section" id="safety">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Stay Safe</span>
+                <h2 class="section-title">Safety Tips &amp; Planning</h2>
+                <p class="section-desc">Your safety is the top priority. Whether you're currently in a dangerous situation or planning to leave, these tips can help protect you.</p>
+            </div>
+
+            <div class="safety-grid">
+                <div class="safety-card">
+                    <div class="safety-card-header">
+                        <span class="safety-icon">🚨</span>
+                        <h4>If You're in Immediate Danger</h4>
+                    </div>
+                    <ul class="safety-list">
+                        <li>Call emergency services or the GBV Hotline <strong>055 100 9000</strong> immediately</li>
+                        <li>Go to a safe place — a friend, neighbour, family member, or shelter</li>
+                        <li>Alert someone you trust about your situation</li>
+                        <li>If possible, take your children and essential documents</li>
+                    </ul>
+                </div>
+
+                <div class="safety-card">
+                    <div class="safety-card-header">
+                        <span class="safety-icon">📋</span>
+                        <h4>Create a Safety Plan</h4>
+                    </div>
+                    <ul class="safety-list">
+                        <li>Identify safe places you can go in an emergency</li>
+                        <li>Keep important documents (ID, passport, bank info) in a secure bag</li>
+                        <li>Memorize important phone numbers</li>
+                        <li>Pack an emergency bag with essentials and hide it somewhere safe</li>
+                        <li>Establish a code word with a trusted friend or family member</li>
+                    </ul>
+                </div>
+
+                <div class="safety-card">
+                    <div class="safety-card-header">
+                        <span class="safety-icon">📱</span>
+                        <h4>Digital Safety</h4>
+                    </div>
+                    <ul class="safety-list">
+                        <li>Use private/incognito browsing when researching help</li>
+                        <li>Clear your browser history regularly</li>
+                        <li>Change passwords that your abuser may know</li>
+                        <li>Check your phone for tracking or spyware apps</li>
+                        <li>Use a trusted friend's phone if yours is monitored</li>
+                    </ul>
+                </div>
+
+                <div class="safety-card">
+                    <div class="safety-card-header">
+                        <span class="safety-icon">💪</span>
+                        <h4>After Leaving</h4>
+                    </div>
+                    <ul class="safety-list">
+                        <li>Change locks, phone numbers, and routines</li>
+                        <li>Inform trusted people of the situation</li>
+                        <li>Seek legal protection (restraining orders)</li>
+                        <li>Access counseling and support groups</li>
+                        <li>Document any further threats or contact</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="quick-exit-info glass-card">
+                <span class="quick-exit-icon">🛡️</span>
+                <div>
+                    <h4>Quick Exit Feature</h4>
+                    <p>Press <kbd>Esc</kbd> or click the <strong>Quick Exit</strong> button at the bottom-right any time to instantly leave this page. Your safety matters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reporting Section -->
+    <section class="section report-section" id="report">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Take Action</span>
+                <h2 class="section-title">Anonymous Reporting</h2>
+                <p class="section-desc">Your identity is protected. Report an incident anonymously and connect with support services. You do not need to provide your name.</p>
+            </div>
+
+            <div class="report-grid">
+                <div class="report-image-wrapper">
+                    <img src="images/reporting.png" alt="Woman taking action by reporting" class="report-image">
+                    <div class="report-assurance glass-card">
+                        <h4>🔐 Your Privacy is Protected</h4>
+                        <ul>
+                            <li>✅ Anonymous submission</li>
+                            <li>✅ Encrypted data</li>
+                            <li>✅ No login required</li>
+                            <li>✅ Safe & confidential</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="report-form-wrapper">
+                    <form class="report-form" id="report-form">
+                        <div class="form-header">
+                            <h3>Report an Incident</h3>
+                            <p>All fields marked with <span class="required-star">*</span> are required. Your report is anonymous.</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="incident-type">Type of Incident <span class="required-star">*</span></label>
+                            <select id="incident-type" required>
+                                <option value="">Select type of incident</option>
+                                <option value="physical">Physical Violence</option>
+                                <option value="emotional">Emotional / Psychological Abuse</option>
+                                <option value="sexual">Sexual Violence</option>
+                                <option value="economic">Economic Abuse</option>
+                                <option value="digital">Digital / Online Abuse</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="incident-description">Describe what happened <span class="required-star">*</span></label>
+                            <textarea id="incident-description" rows="4" placeholder="Please share details of the incident..." required></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="incident-location">Location <span class="required-star">*</span></label>
+                                <input type="text" id="incident-location" placeholder="City, Area, or Address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="incident-phone">Phone Number <span class="required-star">*</span></label>
+                                <input type="tel" id="incident-phone" placeholder="e.g. 055 000 0000" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="incident-date">Approximate Date of Incident</label>
+                            <input type="date" id="incident-date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="support-needed">What support do you need?</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="support" value="legal">
+                                    <span class="checkmark"></span>
+                                    Legal Aid / Lawyer
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="support" value="counseling">
+                                    <span class="checkmark"></span>
+                                    Counseling / Psychologist
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="support" value="shelter">
+                                    <span class="checkmark"></span>
+                                    Safe Shelter
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="support" value="medical">
+                                    <span class="checkmark"></span>
+                                    Medical Assistance
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="support" value="vocational">
+                                    <span class="checkmark"></span>
+                                    Vocational Training
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-report">
+                            Submit Anonymous Report
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="section support-section" id="support">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Get Help</span>
+                <h2 class="section-title">Support &amp; Resources</h2>
+                <p class="section-desc">You don't have to face this alone. Connect with professional lawyers, counselors, psychologists, and vocational training centers.</p>
+            </div>
+
+            <div class="support-grid">
+                <div class="support-card">
+                    <div class="support-card-image">
+                        <img src="images/support.png" alt="Counseling session">
+                    </div>
+                    <div class="support-card-body">
+                        <div class="support-icon-badge">🧠</div>
+                        <h4>Counselors &amp; Psychologists</h4>
+                        <p>Speak with trained professionals who can provide emotional support and trauma-informed therapy.</p>
+                        <ul class="support-links">
+                            <li><a href="https://www.betterhelp.com" target="_blank" rel="noopener">BetterHelp — Online Therapy</a></li>
+                            <li><a href="https://www.psychologytoday.com" target="_blank" rel="noopener">Psychology Today — Find a Therapist</a></li>
+                            <li><a href="https://www.talkspace.com" target="_blank" rel="noopener">Talkspace — Online Counseling</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="support-card">
+                    <div class="support-card-icon-only">⚖️</div>
+                    <div class="support-card-body">
+                        <div class="support-icon-badge">⚖️</div>
+                        <h4>Legal Aid &amp; Lawyers</h4>
+                        <p>Access free or affordable legal services to protect your rights and pursue justice.</p>
+                        <ul class="support-links">
+                            <li><a href="https://www.legalaidghana.org" target="_blank" rel="noopener">Legal Aid Commission Ghana</a></li>
+                            <li><a href="https://www.fidaghana.org" target="_blank" rel="noopener">FIDA Ghana — Women Lawyers</a></li>
+                            <li><a href="https://www.lawsociety.org.uk/find-a-solicitor" target="_blank" rel="noopener">Find a Solicitor</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="support-card">
+                    <div class="support-card-image">
+                        <img src="images/vocational.png" alt="Women in vocational training">
+                    </div>
+                    <div class="support-card-body">
+                        <div class="support-icon-badge">🎓</div>
+                        <h4>Women's Vocational Centers</h4>
+                        <p>Empower yourself through skills training, career guidance, and financial independence programs.</p>
+                        <ul class="support-links">
+                            <li><a href="https://www.unwomen.org" target="_blank" rel="noopener">UN Women — Training Programs</a></li>
+                            <li><a href="https://www.womensworldbanking.org" target="_blank" rel="noopener">Women's World Banking</a></li>
+                            <li><a href="https://www.careghana.org" target="_blank" rel="noopener">CARE Ghana — Women's Programs</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="support-card">
+                    <div class="support-card-icon-only">🏠</div>
+                    <div class="support-card-body">
+                        <div class="support-icon-badge">🏠</div>
+                        <h4>Safe Shelters</h4>
+                        <p>Find temporary accommodation and safe spaces for survivors of domestic violence.</p>
+                        <ul class="support-links">
+                            <li><a href="https://www.domesticshelters.org" target="_blank" rel="noopener">Domestic Shelters Directory</a></li>
+                            <li><a href="https://www.refuge.org.uk" target="_blank" rel="noopener">Refuge — National Domestic Abuse</a></li>
+                            <li><a href="https://www.thehotline.org" target="_blank" rel="noopener">The National Hotline</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotline CTA Section -->
+    <section class="hotline-cta-section">
+        <div class="container">
+            <div class="hotline-cta-card">
+                <div class="hotline-cta-content">
+                    <h2>Need Immediate Help?</h2>
+                    <p>Our GBV Hotline is available 24/7. Trained counselors are standing by to listen, support, and guide you to safety.</p>
+                    <div class="hotline-cta-actions">
+                        <a href="tel:0551009000" class="btn btn-white btn-large">
+                            📞 Call 055 100 9000
+                        </a>
+                        <a href="#report" class="btn btn-outline-white btn-large">
+                            📝 Report Online
+                        </a>
+                    </div>
+                </div>
+                <div class="hotline-cta-visual">
+                    <div class="phone-ring-animation">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                        <div class="phone-icon">📞</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">🛡️</span>
+                    <span class="logo-text">Safe<span class="logo-accent">Haven</span></span>
+                    <p class="footer-desc">SafeHaven is dedicated to ending gender-based violence through awareness, support, and empowerment. Every person deserves to live free from fear.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#awareness">What is GBV?</a></li>
+                        <li><a href="#signs">Signs of Abuse</a></li>
+                        <li><a href="#safety">Safety Tips</a></li>
+                        <li><a href="#report">Report Anonymously</a></li>
+                        <li><a href="#support">Get Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Emergency Contact</h4>
+                    <ul>
+                        <li><a href="tel:0551009000">📞 055 100 9000</a></li>
+                        <li><a href="tel:112">📞 Emergency: 112</a></li>
+                        <li><a href="mailto:help@safehaven.org">✉️ help@safehaven.org</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://www.unwomen.org" target="_blank" rel="noopener">UN Women</a></li>
+                        <li><a href="https://www.who.int" target="_blank" rel="noopener">World Health Organization</a></li>
+                        <li><a href="https://www.legalaidghana.org" target="_blank" rel="noopener">Legal Aid Ghana</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SafeHaven. All rights reserved. <span class="footer-heart">Made with 🧡 for a safer world.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Exit Button -->
+    <button class="quick-exit-btn" id="quick-exit" title="Quick Exit — Press Esc">
+        ✕ Quick Exit
+    </button>
+
+    <!-- Form Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal glass-card">
+            <div class="modal-icon">✅</div>
+            <h3>Report Submitted Successfully</h3>
+            <p>Thank you for your courage. Your anonymous report has been received. A trained professional will review it and take the necessary steps. You are not alone.</p>
+            <button class="btn btn-primary" id="close-modal">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
